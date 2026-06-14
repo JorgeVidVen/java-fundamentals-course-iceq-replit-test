@@ -10,7 +10,7 @@ Replit es el editor principal del curso porque permite escribir y ejecutar Java 
 | Cuenta de Replit | Guardar avances y compartir enlaces. |
 | Archivos de `starter-files` | Código inicial de cada lección. |
 | Archivos de `completed-examples` | Soluciones completas para comparar después del intento propio. |
-| JDoodle u OnlineGDB | Respaldo si Replit no carga. |
+| OnlineGDB | Respaldo si Replit no carga. |
 
 ## Abrir el laboratorio del curso
 

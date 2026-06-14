@@ -17,7 +17,7 @@
 </div>
 
 > **Laboratorio principal:** [Abrir Replit y elegir 06](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
-> **Editor de respaldo:** OnlineGDB.
+> **Editor de respaldo:** [OnlineGDB 06](https://onlinegdb.com/oPj3vFGsZ).
 
 ---
 
@@ -105,7 +105,7 @@ Responde en una libreta o en un comentario del Repl:
 
 - Replit se usará como editor principal porque permite ejecutar desde el navegador.
 - Dev.java y Oracle Java Tutorials se usan como referencia técnica para validar sintaxis y conceptos.
-- JDoodle u OnlineGDB quedan como respaldo si Replit no carga durante la sesión.
+- OnlineGDB queda como respaldo si Replit no carga durante la sesión.
 
 ## Qué integra el proyecto final
 

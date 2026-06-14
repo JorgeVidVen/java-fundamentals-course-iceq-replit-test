@@ -17,6 +17,7 @@
 </div>
 
 > **Indicaciones:** responde antes de abrir cada solución. El objetivo no es memorizar frases, sino comprobar si puedes explicar el programa con tus propias palabras.
+> **Editor de respaldo:** [OnlineGDB 01](https://onlinegdb.com/BGAjFwIsY).
 
 ---
 
@@ -84,7 +85,7 @@ Una respuesta completa debería mencionar:
 
 Porque el enunciado exige herramientas online y gratuitas. Replit permite escribir y ejecutar Java desde el navegador, sin pedir instalación local de Java, JDK o IDE.
 
-JDoodle y OnlineGDB pueden ser respaldo, pero el flujo oficial del curso debe ser Replit para mantener consistencia.
+OnlineGDB puede ser respaldo, pero el flujo oficial del curso debe ser Replit para mantener consistencia.
 
 </details>
 

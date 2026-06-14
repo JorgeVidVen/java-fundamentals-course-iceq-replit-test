@@ -17,6 +17,7 @@
 </div>
 
 > **Laboratorio principal:** [Abrir Replit y elegir 02](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
+> **Editor de respaldo:** [OnlineGDB 02](https://onlinegdb.com/SIXBGJ9at).
 > **Archivo base:** `starter-files/lesson-02-variables/Main.java`.  
 > **Solución de referencia:** `completed-examples/lesson-02-variables/`.
 

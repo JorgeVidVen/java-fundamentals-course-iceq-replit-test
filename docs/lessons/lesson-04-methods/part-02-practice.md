@@ -17,7 +17,7 @@
 </div>
 
 > **Laboratorio principal:** [Abrir Replit y elegir 04](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
-> **Editor de respaldo:** OnlineGDB.
+> **Editor de respaldo:** [OnlineGDB 04](https://onlinegdb.com/y7pX21HEiO).
 
 ---
 
@@ -38,7 +38,7 @@ La calculadora es pequeña, pero enseña dos ideas centrales para cualquier prog
 3. Presiona **Run** una vez antes de editar.
 4. Lee la consola. Si aparece un error, úsalo como pista.
 
-> **Respaldo:** si Replit no está disponible, usa OnlineGDB copiando los archivos Java de esta carpeta. La entrega oficial debe mantener Replit como enlace principal.
+> **Respaldo:** si Replit no está disponible, abre [OnlineGDB 04](https://onlinegdb.com/y7pX21HEiO). La entrega oficial debe mantener Replit como enlace principal.
 
 ## Trabajo paso a paso
 

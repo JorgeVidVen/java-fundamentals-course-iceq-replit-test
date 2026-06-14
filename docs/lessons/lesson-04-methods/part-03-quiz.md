@@ -17,7 +17,7 @@
 </div>
 
 > **Laboratorio principal:** [Abrir Replit y elegir 04](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
-> **Editor de respaldo:** OnlineGDB.
+> **Editor de respaldo:** [OnlineGDB 04](https://onlinegdb.com/y7pX21HEiO).
 
 ---
 

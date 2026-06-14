@@ -21,7 +21,7 @@
 
 Este repositorio contiene el material fuente para un curso introductorio de aproximadamente una hora sobre fundamentos de Java y Programación Orientada a Objetos. Está orientado a estudiantes de secundaria sin experiencia previa.
 
-La herramienta principal de práctica es **Replit**. JDoodle y OnlineGDB quedan como respaldo operativo si Replit no está disponible durante una sesión.
+La herramienta principal de práctica es **Replit**. OnlineGDB queda como respaldo operativo si Replit no está disponible durante una sesión.
 
 ## Estructura
 

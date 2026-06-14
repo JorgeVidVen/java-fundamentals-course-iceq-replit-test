@@ -38,21 +38,21 @@ La ruta empieza con programas mínimos y avanza hacia una aplicación de consola
 | Uso | Herramienta |
 |---|---|
 | Editor principal de prácticas | Replit |
-| Respaldo si Replit no carga | JDoodle u OnlineGDB |
+| Respaldo si Replit no carga | OnlineGDB |
 | Alojamiento de videos | YouTube no listado |
 | Código fuente | GitHub público |
 | Entrega documental | Markdown exportado a PDF |
 
 ## Secuencia de lecciones
 
-| Lección | Duración | Video del curso | Laboratorio Replit | Contenido | Producto |
-|---|---:|---|---|---|---|
-| 01. Primer programa en Java | 7 min | Pendiente | [Abrir 01](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-01-hello-world/part-01-theory.md) | Mensaje en consola |
-| 02. Variables y tipos de datos | 9 min | Pendiente | [Abrir 02](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-02-variables/part-01-theory.md) | Ficha de estudiante |
-| 03. Condiciones y bucles | 10 min | Pendiente | [Abrir 03](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-03-if-loops/part-01-theory.md) | Reglas y repeticiones |
-| 04. Métodos y entrada por consola | 10 min | Pendiente | [Abrir 04](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-04-methods/part-01-theory.md) | Calculadora mínima |
-| 05. Clases y objetos | 12 min | Pendiente | [Abrir 05](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-05-classes-objects/part-01-theory.md) | Modelo de jugador |
-| 06. Encapsulación y proyecto final | 12 min | Pendiente | [Abrir 06](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-06-final-project/part-01-theory.md) | Aventura del Número Secreto |
+| Lección | Duración | Video del curso | Laboratorio Replit | Respaldo OnlineGDB | Contenido | Producto |
+|---|---:|---|---|---|---|---|
+| 01. Primer programa en Java | 7 min | Pendiente | [Abrir 01](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [OnlineGDB 01](https://onlinegdb.com/BGAjFwIsY) | [Contenido](docs/lessons/lesson-01-hello-world/part-01-theory.md) | Mensaje en consola |
+| 02. Variables y tipos de datos | 9 min | Pendiente | [Abrir 02](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [OnlineGDB 02](https://onlinegdb.com/SIXBGJ9at) | [Contenido](docs/lessons/lesson-02-variables/part-01-theory.md) | Ficha de estudiante |
+| 03. Condiciones y bucles | 10 min | Pendiente | [Abrir 03](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [OnlineGDB 03](https://onlinegdb.com/TQVEAnguN) | [Contenido](docs/lessons/lesson-03-if-loops/part-01-theory.md) | Reglas y repeticiones |
+| 04. Métodos y entrada por consola | 10 min | Pendiente | [Abrir 04](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [OnlineGDB 04](https://onlinegdb.com/y7pX21HEiO) | [Contenido](docs/lessons/lesson-04-methods/part-01-theory.md) | Calculadora mínima |
+| 05. Clases y objetos | 12 min | Pendiente | [Abrir 05](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [OnlineGDB 05](https://onlinegdb.com/0Vaq0M_jl) | [Contenido](docs/lessons/lesson-05-classes-objects/part-01-theory.md) | Modelo de jugador |
+| 06. Encapsulación y proyecto final | 12 min | Pendiente | [Abrir 06](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [OnlineGDB 06](https://onlinegdb.com/oPj3vFGsZ) | [Contenido](docs/lessons/lesson-06-final-project/part-01-theory.md) | Aventura del Número Secreto |
 
 ## Ruta de aprendizaje
 
@@ -84,6 +84,7 @@ La encapsulación protege reglas internas. El proyecto final integra entrada, m�
 
 - Repositorio GitHub público: https://github.com/ICEQ2026/java-fundamentals-course-iceq.
 - Laboratorio Replit del curso: https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq.
+- Respaldos OnlineGDB por lección: `docs/online-editor-links.md`.
 - Contenido del estudiante: `docs/lessons/`.
 - Preparación del entorno Replit: `docs/replit-lab-guide.md`.
 - Código inicial Java: `starter-files/`.
