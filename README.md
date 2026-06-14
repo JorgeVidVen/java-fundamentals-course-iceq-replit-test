@@ -23,6 +23,21 @@ Este repositorio contiene el material fuente para un curso introductorio de apro
 
 La herramienta principal de práctica es **Replit**. OnlineGDB queda como respaldo operativo si Replit no está disponible durante una sesión.
 
+## Enlaces OnlineGDB
+
+Cada enlace abre su propio ejercicio Java en OnlineGDB. Los starters contienen el código inicial para practicar; las soluciones completas sirven para comparar después de intentar el ejercicio.
+
+| Lección | Starter | Solución completa |
+|---|---|---|
+| 01. Primer programa en Java | [Starter 01](https://onlinegdb.com/DpiiUho9o) | [Solución 01](https://onlinegdb.com/DokzxHMro) |
+| 02. Variables y tipos de datos | [Starter 02](https://onlinegdb.com/FhUPS0PVw) | [Solución 02](https://onlinegdb.com/SEBt2Y4xt) |
+| 03. Condiciones y bucles | [Starter 03](https://onlinegdb.com/_wqDQverh) | [Solución 03](https://onlinegdb.com/K7hddUCgb) |
+| 04. Métodos y entrada por consola | [Starter 04](https://onlinegdb.com/3vbyyBWFm) | [Solución 04](https://onlinegdb.com/zRX0P7rjO) |
+| 05. Clases y objetos | [Starter 05](https://onlinegdb.com/Q5H-c3Kni) | [Solución 05](https://onlinegdb.com/anMT7VtKH) |
+| 06. Encapsulación y proyecto final | [Starter 06](https://onlinegdb.com/dW3csRg_i) | [Solución 06](https://onlinegdb.com/d3bMZiK4En) |
+
+> **Nota:** los enlaces compartidos de OnlineGDB expiran en 1 mes. Para enlaces permanentes, inicia sesión en OnlineGDB y usa la opción **Keep Forever**.
+
 ## Estructura
 
 ```text
