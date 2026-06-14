@@ -26,6 +26,7 @@ Esta carpeta contiene una solución completa para la lección 04. Debe usarse de
 | Tema | métodos, parámetros, return y Scanner |
 | Producto | Calculadora simple |
 | Editor sugerido | Replit |
+| OnlineGDB solución | [Abrir solución 04](https://onlinegdb.com/zRX0P7rjO) |
 | Comparación recomendada | Revisar diferencias contra el código starter antes de copiar. |
 
 ## Cómo revisar la solución

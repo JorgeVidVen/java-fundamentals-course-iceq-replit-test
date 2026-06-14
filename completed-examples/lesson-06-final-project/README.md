@@ -26,6 +26,7 @@ Esta carpeta contiene una solución completa para la lección 06. Debe usarse de
 | Tema | private, getters, métodos públicos, arrays y proyecto integrado |
 | Producto | Aventura del Número Secreto |
 | Editor sugerido | Replit |
+| OnlineGDB solución | [Abrir solución 06](https://onlinegdb.com/d3bMZiK4En) |
 | Comparación recomendada | Revisar diferencias contra el código starter antes de copiar. |
 
 ## Cómo revisar la solución

@@ -26,6 +26,7 @@ Esta carpeta contiene una solución completa para la lección 03. Debe usarse de
 | Tema | if, else, else if, operadores relacionales, for y break |
 | Producto | Reglas y repeticiones con número esperado |
 | Editor sugerido | Replit |
+| OnlineGDB solución | [Abrir solución 03](https://onlinegdb.com/K7hddUCgb) |
 | Comparación recomendada | Revisar diferencias contra el código starter antes de copiar. |
 
 ## Cómo revisar la solución

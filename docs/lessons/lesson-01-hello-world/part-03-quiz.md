@@ -17,7 +17,7 @@
 </div>
 
 > **Indicaciones:** responde antes de abrir cada solución. El objetivo no es memorizar frases, sino comprobar si puedes explicar el programa con tus propias palabras.
-> **Editor de respaldo:** [OnlineGDB 01](https://onlinegdb.com/BGAjFwIsY).
+> **Editor de respaldo:** [OnlineGDB 01](https://onlinegdb.com/DpiiUho9o).
 
 ---
 

@@ -26,6 +26,7 @@ Esta carpeta contiene una solución completa para la lección 02. Debe usarse de
 | Tema | String, int, double, boolean y concatenación |
 | Producto | Ficha de estudiante |
 | Editor sugerido | Replit |
+| OnlineGDB solución | [Abrir solución 02](https://onlinegdb.com/SEBt2Y4xt) |
 | Comparación recomendada | Revisar diferencias contra el código starter antes de copiar. |
 
 ## Cómo revisar la solución

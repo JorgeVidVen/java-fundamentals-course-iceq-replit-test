@@ -26,6 +26,7 @@ Esta carpeta contiene una solución completa para la lección 01. Debe usarse de
 | Tema | estructura mínima, método main y salida con System.out.println |
 | Producto | Mensaje en consola |
 | Editor sugerido | Replit |
+| OnlineGDB solución | [Abrir solución 01](https://onlinegdb.com/DokzxHMro) |
 | Comparación recomendada | Revisar diferencias contra el código starter antes de copiar. |
 
 ## Cómo revisar la solución

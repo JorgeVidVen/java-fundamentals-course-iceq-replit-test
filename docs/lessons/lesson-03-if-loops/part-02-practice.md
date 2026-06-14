@@ -17,7 +17,7 @@
 </div>
 
 > **Laboratorio principal:** [Abrir Replit y elegir 03](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
-> **Editor de respaldo:** [OnlineGDB 03](https://onlinegdb.com/TQVEAnguN).
+> **Editor de respaldo:** [OnlineGDB 03](https://onlinegdb.com/_wqDQverh).
 
 ---
 
@@ -38,7 +38,7 @@ La práctica introduce reglas, intentos y repetición controlada mediante un eje
 3. Presiona **Run** una vez antes de editar.
 4. Lee la consola. Si aparece un error, úsalo como pista.
 
-> **Respaldo:** si Replit no está disponible, abre [OnlineGDB 03](https://onlinegdb.com/TQVEAnguN). La entrega oficial debe mantener Replit como enlace principal.
+> **Respaldo:** si Replit no está disponible, abre [OnlineGDB 03](https://onlinegdb.com/_wqDQverh). La entrega oficial debe mantener Replit como enlace principal.
 
 ## Trabajo paso a paso
 

@@ -17,7 +17,7 @@
 </div>
 
 > **Indicaciones:** responde primero sin abrir la solución. Si dudas, vuelve al laboratorio y ejecuta un ejemplo mínimo en Replit.
-> **Editor de respaldo:** [OnlineGDB 02](https://onlinegdb.com/SIXBGJ9at).
+> **Editor de respaldo:** [OnlineGDB 02](https://onlinegdb.com/FhUPS0PVw).
 
 ---
 

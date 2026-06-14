@@ -17,7 +17,7 @@
 </div>
 
 > **Laboratorio principal:** [Abrir Replit y elegir 05](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
-> **Editor de respaldo:** [OnlineGDB 05](https://onlinegdb.com/0Vaq0M_jl).
+> **Editor de respaldo:** [OnlineGDB 05](https://onlinegdb.com/Q5H-c3Kni).
 
 ---
 
@@ -38,7 +38,7 @@ La práctica convierte variables sueltas en un modelo simple. Es el puente entre
 3. Presiona **Run** una vez antes de editar.
 4. Lee la consola. Si aparece un error, úsalo como pista.
 
-> **Respaldo:** si Replit no está disponible, abre [OnlineGDB 05](https://onlinegdb.com/0Vaq0M_jl). La entrega oficial debe mantener Replit como enlace principal.
+> **Respaldo:** si Replit no está disponible, abre [OnlineGDB 05](https://onlinegdb.com/Q5H-c3Kni). La entrega oficial debe mantener Replit como enlace principal.
 
 ## Trabajo paso a paso
 

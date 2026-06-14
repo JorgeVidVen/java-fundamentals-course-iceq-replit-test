@@ -26,6 +26,7 @@ Esta carpeta contiene una solución completa para la lección 05. Debe usarse de
 | Tema | clases, objetos, atributos privados, constructores, new y métodos |
 | Producto | Modelo simple con jugadores y sala de práctica |
 | Editor sugerido | Replit |
+| OnlineGDB solución | [Abrir solución 05](https://onlinegdb.com/anMT7VtKH) |
 | Comparación recomendada | Revisar diferencias contra el código starter antes de copiar. |
 
 ## Cómo revisar la solución

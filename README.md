@@ -72,7 +72,7 @@ El curso usa español técnico claro. Se priorizan términos como biblioteca, re
 ## Estado pendiente
 
 - Enlace del repositorio GitHub público publicado en `course-plan.md`.
-- Enlaces Replit por lección publicados en `docs/online-editor-links.md`.
+- Enlaces OnlineGDB por starter y solución completa publicados en `docs/online-editor-links.md`.
 - Enlaces YouTube no listados.
 - Reporte de participación del equipo.
 
