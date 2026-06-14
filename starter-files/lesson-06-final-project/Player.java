@@ -1,20 +1,21 @@
 /*
- * Lesson 06: Encapsulated Player
+ * Lección 06: Player encapsulado
  *
- * Goal:
- * Protect object data with private fields and expose behavior through methods.
+ * Objetivo:
+ * Proteger los datos del objeto con campos private y exponer comportamiento
+ * mediante métodos.
  *
- * Context:
- * Encapsulation means other classes should not change Player's internal data
- * directly. Game can ask Player to add points, but Player decides whether the
- * change is valid.
+ * Contexto:
+ * Encapsulación significa que otras clases no deben cambiar directamente los
+ * datos internos de Player. Game puede pedir a Player que agregue puntos, pero
+ * Player decide si el cambio es válido.
  *
- * Student work:
- * 1. Complete the constructor.
- * 2. Keep name and score private.
- * 3. Return data through getters.
- * 4. Change score only through addScore.
- * 5. Ignore negative points so the object protects its own state.
+ * Trabajo del estudiante:
+ * 1. Completa el constructor.
+ * 2. Mantén name y score como private.
+ * 3. Devuelve datos mediante getters.
+ * 4. Cambia score solo mediante addScore.
+ * 5. Ignora puntos negativos para que el objeto proteja su propio estado.
  */
 
 public class Player {
@@ -22,8 +23,8 @@ public class Player {
     private int score;
 
     public Player(String name) {
-        // TODO 1: Assign the parameter name to this.name.
-        // TODO 2: Initialize score with 0.
+        // TODO 1: Asigna el parámetro name a this.name.
+        // TODO 2: Inicializa score con 0.
         
     }
 
@@ -32,7 +33,7 @@ public class Player {
     }
 
     public void addScore(int points) {
-        // TODO 3: Add points to score only when points is greater than 0.
+        // TODO 3: Suma points a score solo cuando points sea mayor que 0.
         
     }
 }

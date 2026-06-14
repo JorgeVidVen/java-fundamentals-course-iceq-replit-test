@@ -1,19 +1,21 @@
 /*
- * Lesson 03: If statements and loops
+ * Lección 03: Condiciones y bucles
  *
- * Goal:
- * Use a condition to choose between two messages and a loop to repeat a task.
+ * Objetivo:
+ * Usar una condición para elegir entre dos mensajes y un bucle para repetir
+ * una tarea.
  *
- * Context:
- * Variables store information. Conditions decide what path to take. Loops
- * repeat a block of code while a rule remains true.
+ * Contexto:
+ * Las variables guardan información. Las condiciones deciden qué camino tomar.
+ * Los bucles repiten un bloque de código mientras una regla siga siendo
+ * verdadera.
  *
- * Student work:
- * 1. Write a for loop with an attempt counter from 1 to 5.
- * 2. Compare guess with secretNumber inside the loop.
- * 3. Print a message for the matching case.
- * 4. Print a different message for the non-matching case.
- * 5. Add break after the correct case works.
+ * Trabajo del estudiante:
+ * 1. Escribe un bucle for con un contador de intentos del 1 al 5.
+ * 2. Compara guess con secretNumber dentro del bucle.
+ * 3. Imprime un mensaje para el caso correcto.
+ * 4. Imprime un mensaje distinto para el caso incorrecto.
+ * 5. Agrega break después de que el caso correcto funcione.
  */
 
 public class Main {
@@ -22,11 +24,11 @@ public class Main {
         int guess = 7;
         
         // TODO:
-        // Write your for loop here.
-        // Suggested counter name: attempt.
-        // Suggested starting value: 1.
-        // Suggested condition: attempt <= 5.
-        // Suggested update: attempt++.
+        // Escribe aquí tu bucle for.
+        // Nombre sugerido para el contador: attempt.
+        // Valor inicial sugerido: 1.
+        // Condición sugerida: attempt <= 5.
+        // Actualización sugerida: attempt++.
         
     }
 }

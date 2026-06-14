@@ -1,41 +1,42 @@
 import java.util.Scanner;
 
 /*
- * Lesson 04: Methods and Scanner
+ * Lección 04: Métodos y Scanner
  *
- * Goal:
- * Split a small console program into named actions and read one number from
- * the console.
+ * Objetivo:
+ * Dividir un programa pequeño de consola en acciones con nombre y leer un
+ * número desde la consola.
  *
- * Context:
- * main should coordinate the program, not contain every detail. A method gives
- * a name to a repeated or meaningful action. Scanner lets the user type data.
+ * Contexto:
+ * main debe coordinar el programa, no contener todos los detalles. Un método
+ * da nombre a una acción repetida o importante. Scanner permite que el usuario
+ * escriba datos.
  *
- * Student work:
- * - Create printStartMessage below main.
- * - Call printStartMessage from main.
- * - Read one integer with scanner.nextInt().
- * - Print the number back with a clear sentence.
+ * Trabajo del estudiante:
+ * - Crea printStartMessage debajo de main.
+ * - Llama a printStartMessage desde main.
+ * - Lee un número entero con scanner.nextInt().
+ * - Imprime el número con una oración clara.
  */
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         
         // TODO 1:
-        // Call printStartMessage() here.
+        // Llama aquí a printStartMessage().
         
-        System.out.println("Enter one integer number:");
+        System.out.println("Ingresa un número entero:");
         // TODO 2:
-        // Create an int variable and assign scanner.nextInt() to it.
+        // Crea una variable int y asígnale scanner.nextInt().
         
         // TODO 3:
-        // Print the number entered by the user.
-        // Use a full sentence, not only the number.
+        // Imprime el número ingresado por el usuario.
+        // Usa una oración completa, no solo el número.
         
     }
     
     // TODO 4:
-    // Create a static void method named printStartMessage.
-    // It should print one or two lines that explain what the program does.
+    // Crea un método static void llamado printStartMessage.
+    // Debe imprimir una o dos líneas que expliquen qué hace el programa.
     
 }

@@ -1,17 +1,17 @@
 /*
- * Lesson 05: Supporting class
+ * Lección 05: Clase de apoyo
  *
- * Goal:
- * Read an already completed class and use it from Main.
+ * Objetivo:
+ * Leer una clase ya completada y usarla desde Main.
  *
- * Context:
- * This file is intentionally almost complete. Its purpose is to show that a
- * program can have more than one class. Player represents a person or
- * participant; TreasureRoom represents a place with a name and a limit.
+ * Contexto:
+ * Este archivo está casi completo de forma intencional. Su propósito es mostrar
+ * que un programa puede tener más de una clase. Player representa a una persona
+ * o participante; TreasureRoom representa un lugar con nombre y límite.
  *
- * Student work:
- * Use this class from Main after Player works. Notice how the constructor
- * receives the data needed to create a useful object.
+ * Trabajo del estudiante:
+ * Usa esta clase desde Main después de que Player funcione. Observa cómo el
+ * constructor recibe los datos necesarios para crear un objeto útil.
  */
 
 public class TreasureRoom {

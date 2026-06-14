@@ -1,25 +1,26 @@
 /*
- * Lesson 01: Hello World
+ * Lección 01: Hola mundo
  *
- * Goal:
- * Run the smallest useful Java program and identify where console output is
- * written.
+ * Objetivo:
+ * Ejecutar el programa Java útil más pequeño e identificar dónde se escribe
+ * la salida de consola.
  *
- * Context:
- * This file is intentionally simple. The first skill is not writing a large
- * program; it is confirming that Replit can execute Java and that the console
- * shows the text sent by System.out.println.
+ * Contexto:
+ * Este archivo es intencionalmente simple. La primera habilidad no es escribir
+ * un programa grande; es confirmar que Replit puede ejecutar Java y que la
+ * consola muestra el texto enviado por System.out.println.
  *
- * Student work:
- * 1. Press Run before editing.
- * 2. Change only the text inside the quotation marks.
- * 3. Run again and compare the console output.
+ * Trabajo del estudiante:
+ * 1. Presiona Run antes de editar.
+ * 2. Cambia solo el texto dentro de las comillas.
+ * 3. Ejecuta otra vez y compara la salida en consola.
  *
- * Keep the class name Main. Replit expects this starter to run from Main.java.
+ * Mantén el nombre de clase Main. Replit espera ejecutar este starter desde
+ * Main.java.
  */
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello, World");
+        System.out.println("Hola, mundo");
     }
 }

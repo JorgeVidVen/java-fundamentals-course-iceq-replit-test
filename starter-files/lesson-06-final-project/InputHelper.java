@@ -1,14 +1,14 @@
 import java.util.Scanner;
 
 /*
- * Small helper for console input.
+ * Pequeña clase de apoyo para entrada por consola.
  *
- * Game asks for information; InputHelper handles how that information is read.
- * This keeps Scanner usage in one predictable place.
+ * Game pide información; InputHelper se encarga de cómo se lee esa información.
+ * Esto mantiene el uso de Scanner en un lugar predecible.
  *
- * Starter limitation:
- * readNumber expects a valid integer. Later this can be improved with error
- * handling, but the first version keeps the flow easy to read.
+ * Limitación del starter:
+ * readNumber espera un número entero válido. Más adelante esto puede mejorar
+ * con manejo de errores, pero la primera versión mantiene el flujo fácil de leer.
  */
 public class InputHelper {
     private Scanner scanner;
@@ -24,9 +24,9 @@ public class InputHelper {
 
     public int readNumber(String message) {
         System.out.print(message);
-        // Starter note:
-        // If the user writes text instead of a number, Java will throw
-        // NumberFormatException. The completed example may improve this later.
+        // Nota del starter:
+        // Si el usuario escribe texto en vez de un número, Java lanzará
+        // NumberFormatException. La solución completa puede mejorar esto después.
         return Integer.parseInt(scanner.nextLine());
     }
 }

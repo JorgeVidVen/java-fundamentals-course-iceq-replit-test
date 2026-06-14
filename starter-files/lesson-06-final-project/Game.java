@@ -1,14 +1,14 @@
 import java.util.Scanner;
 
 /*
- * Coordinates the final console project.
+ * Coordina el proyecto final de consola.
  *
- * Main should not contain the full program. This class keeps the flow:
- * welcome message, player creation, rounds, score and closing message.
+ * Main no debe contener todo el programa. Esta clase mantiene el flujo:
+ * mensaje de bienvenida, creación del jugador, rondas, puntaje y cierre.
  *
- * Student work:
- * Add the missing final-project flow here after Player and InputHelper are
- * understood. Keep each responsibility in the class where it belongs.
+ * Trabajo del estudiante:
+ * Agrega aquí el flujo faltante del proyecto final después de entender Player
+ * e InputHelper. Mantén cada responsabilidad en la clase que corresponde.
  */
 public class Game {
     private Scanner scanner;

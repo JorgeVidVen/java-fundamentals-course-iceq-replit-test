@@ -1,15 +1,16 @@
 /*
- * Lesson 06: Final Project
+ * Lección 06: Proyecto final
  *
- * Goal:
- * Keep the entry point small. Main only starts the program.
+ * Objetivo:
+ * Mantener pequeño el punto de entrada. Main solo inicia el programa.
  *
- * Context:
- * A complete console project can become difficult to read if all logic is
- * written in main. This file delegates the real flow to Game.
+ * Contexto:
+ * Un proyecto completo de consola puede volverse difícil de leer si toda la
+ * lógica se escribe en main. Este archivo delega el flujo real a Game.
  *
- * Student work:
- * Usually no change is needed here. If something fails, inspect Game first.
+ * Trabajo del estudiante:
+ * Normalmente no hace falta cambiar este archivo. Si algo falla, revisa primero
+ * Game.
  */
 
 public class Main {
