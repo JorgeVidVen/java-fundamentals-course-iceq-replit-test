@@ -57,7 +57,7 @@ scripts/
 1. Leer `course-plan.md`.
 2. Preparar el entorno con `docs/replit-lab-guide.md`.
 3. Estudiar cada lección desde `docs/lessons`.
-4. Crear un Repl por lección usando solo el código de `starter-files`.
+4. Abrir el laboratorio en Replit y elegir la lección desde la consola.
 5. Comparar la práctica terminada con `completed-examples`.
 6. Revisar `course-plan.md` para enlaces pendientes y evidencias del curso.
 
@@ -71,8 +71,8 @@ El curso usa español técnico claro. Se priorizan términos como biblioteca, re
 
 ## Estado pendiente
 
-- Enlace del repositorio GitHub público.
-- Enlaces Replit por lección.
+- Enlace del repositorio GitHub público publicado en `course-plan.md`.
+- Enlaces Replit por lección publicados en `docs/online-editor-links.md`.
 - Enlaces YouTube no listados.
 - Reporte de participación del equipo.
 

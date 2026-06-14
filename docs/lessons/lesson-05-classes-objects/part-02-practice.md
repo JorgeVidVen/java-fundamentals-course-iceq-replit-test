@@ -16,7 +16,7 @@
 
 </div>
 
-> **Laboratorio principal:** Replit pendiente.  
+> **Laboratorio principal:** [Abrir Replit y elegir 05](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
 > **Editor de respaldo:** JDoodle.
 
 ---
@@ -33,7 +33,7 @@ La práctica convierte variables sueltas en un modelo simple. Es el puente entre
 
 ### Preparación
 
-1. Abre el enlace de Replit de esta lección.
+1. Abre el enlace Replit del curso y elige la lección 05 en la consola.
 2. Verifica que el archivo principal sea `Main.java` o el archivo indicado en la práctica.
 3. Presiona **Run** una vez antes de editar.
 4. Lee la consola. Si aparece un error, úsalo como pista.
@@ -42,7 +42,7 @@ La práctica convierte variables sueltas en un modelo simple. Es el puente entre
 
 ## Trabajo paso a paso
 
-1. Abre el Repl de la lección 05.
+1. Abre el laboratorio Replit del curso y selecciona la lección 05.
 2. En `Player.java`, agrega atributos `name` y `score`.
 3. Crea un constructor que reciba `name`.
 4. Agrega un método para mostrar estado.

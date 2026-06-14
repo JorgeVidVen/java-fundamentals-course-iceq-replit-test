@@ -12,7 +12,17 @@ Replit es el editor principal del curso porque permite escribir y ejecutar Java 
 | Archivos de `completed-examples` | Soluciones completas para comparar después del intento propio. |
 | JDoodle u OnlineGDB | Respaldo si Replit no carga. |
 
-## Crear un Repl
+## Abrir el laboratorio del curso
+
+1. Abrir https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq.
+2. Importar el repositorio en Replit.
+3. Presionar **Run**.
+4. Esperar a que la consola muestre el menú de lecciones.
+5. Escribir el número de lección y presionar **Enter**.
+
+La consola compila solo los archivos Java de la lección elegida. Esto evita conflictos entre carpetas, porque varias prácticas usan una clase `Main` en el default package.
+
+## Crear un Repl manual
 
 1. Abrir Replit en el navegador.
 2. Crear un proyecto nuevo con plantilla Java.

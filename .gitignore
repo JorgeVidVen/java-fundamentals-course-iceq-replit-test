@@ -11,6 +11,7 @@ desktop.ini
 
 # Java build output
 *.class
+.replit-build/
 out/
 bin/
 build/

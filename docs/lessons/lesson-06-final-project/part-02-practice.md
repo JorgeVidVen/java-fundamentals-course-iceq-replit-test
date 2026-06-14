@@ -16,7 +16,7 @@
 
 </div>
 
-> **Laboratorio principal:** Replit pendiente.  
+> **Laboratorio principal:** [Abrir Replit y elegir 06](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
 > **Editor de respaldo:** OnlineGDB.
 
 ---
@@ -33,7 +33,7 @@ La práctica final no busca añadir temas nuevos. Busca integrar lo aprendido en
 
 ### Preparación
 
-1. Abre el enlace de Replit de esta lección.
+1. Abre el enlace Replit del curso y elige la lección 06 en la consola.
 2. Verifica que el archivo principal sea `Main.java` o el archivo indicado en la práctica.
 3. Presiona **Run** una vez antes de editar.
 4. Lee la consola. Si aparece un error, úsalo como pista.
@@ -42,7 +42,7 @@ La práctica final no busca añadir temas nuevos. Busca integrar lo aprendido en
 
 ## Trabajo paso a paso
 
-1. Abre el Repl final.
+1. Abre el laboratorio Replit del curso y selecciona la lección 06.
 2. Ejecuta el starter y observa qué clases participan.
 3. Completa el constructor de `Player`.
 4. Protege el puntaje con `private` y métodos públicos.

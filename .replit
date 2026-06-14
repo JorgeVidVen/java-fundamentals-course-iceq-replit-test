@@ -1,0 +1,10 @@
+run = "bash scripts/run-replit-lesson.sh"
+entrypoint = "starter-files/lesson-01-hello-world/Main.java"
+hidden = ["**/*.class", ".replit-build"]
+language = "java"
+
+[packager]
+language = "java"
+
+[packager.features]
+packageSearch = true

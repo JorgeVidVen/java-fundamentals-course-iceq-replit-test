@@ -16,7 +16,7 @@
 
 </div>
 
-> **Laboratorio principal:** Replit pendiente.  
+> **Laboratorio principal:** [Abrir Replit y elegir 02](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
 > **Archivo base:** `starter-files/lesson-02-variables/Main.java`.
 
 ---

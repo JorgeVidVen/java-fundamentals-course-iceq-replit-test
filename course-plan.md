@@ -47,12 +47,12 @@ La ruta empieza con programas mínimos y avanza hacia una aplicación de consola
 
 | Lección | Duración | Video del curso | Laboratorio Replit | Contenido | Producto |
 |---|---:|---|---|---|---|
-| 01. Primer programa en Java | 7 min | Pendiente | Pendiente | [Contenido](docs/lessons/lesson-01-hello-world/part-01-theory.md) | Mensaje en consola |
-| 02. Variables y tipos de datos | 9 min | Pendiente | Pendiente | [Contenido](docs/lessons/lesson-02-variables/part-01-theory.md) | Ficha de estudiante |
-| 03. Condiciones y bucles | 10 min | Pendiente | Pendiente | [Contenido](docs/lessons/lesson-03-if-loops/part-01-theory.md) | Reglas y repeticiones |
-| 04. Métodos y entrada por consola | 10 min | Pendiente | Pendiente | [Contenido](docs/lessons/lesson-04-methods/part-01-theory.md) | Calculadora mínima |
-| 05. Clases y objetos | 12 min | Pendiente | Pendiente | [Contenido](docs/lessons/lesson-05-classes-objects/part-01-theory.md) | Modelo de jugador |
-| 06. Encapsulación y proyecto final | 12 min | Pendiente | Pendiente | [Contenido](docs/lessons/lesson-06-final-project/part-01-theory.md) | Aventura del Número Secreto |
+| 01. Primer programa en Java | 7 min | Pendiente | [Abrir 01](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-01-hello-world/part-01-theory.md) | Mensaje en consola |
+| 02. Variables y tipos de datos | 9 min | Pendiente | [Abrir 02](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-02-variables/part-01-theory.md) | Ficha de estudiante |
+| 03. Condiciones y bucles | 10 min | Pendiente | [Abrir 03](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-03-if-loops/part-01-theory.md) | Reglas y repeticiones |
+| 04. Métodos y entrada por consola | 10 min | Pendiente | [Abrir 04](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-04-methods/part-01-theory.md) | Calculadora mínima |
+| 05. Clases y objetos | 12 min | Pendiente | [Abrir 05](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-05-classes-objects/part-01-theory.md) | Modelo de jugador |
+| 06. Encapsulación y proyecto final | 12 min | Pendiente | [Abrir 06](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq) | [Contenido](docs/lessons/lesson-06-final-project/part-01-theory.md) | Aventura del Número Secreto |
 
 ## Ruta de aprendizaje
 
@@ -82,7 +82,8 @@ La encapsulación protege reglas internas. El proyecto final integra entrada, m�
 
 ## Enlaces del repositorio
 
-- Repositorio GitHub público: pendiente.
+- Repositorio GitHub público: https://github.com/ICEQ2026/java-fundamentals-course-iceq.
+- Laboratorio Replit del curso: https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq.
 - Contenido del estudiante: `docs/lessons/`.
 - Preparación del entorno Replit: `docs/replit-lab-guide.md`.
 - Código inicial Java: `starter-files/`.

@@ -16,7 +16,7 @@
 
 </div>
 
-> **Laboratorio principal:** Replit pendiente.  
+> **Laboratorio principal:** [Abrir Replit y elegir 03](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
 > **Editor de respaldo:** OnlineGDB.
 
 ---
@@ -33,7 +33,7 @@ La práctica introduce reglas, intentos y repetición controlada mediante un eje
 
 ### Preparación
 
-1. Abre el enlace de Replit de esta lección.
+1. Abre el enlace Replit del curso y elige la lección 03 en la consola.
 2. Verifica que el archivo principal sea `Main.java` o el archivo indicado en la práctica.
 3. Presiona **Run** una vez antes de editar.
 4. Lee la consola. Si aparece un error, úsalo como pista.
@@ -42,7 +42,7 @@ La práctica introduce reglas, intentos y repetición controlada mediante un eje
 
 ## Trabajo paso a paso
 
-1. Abre el Repl de la lección 03.
+1. Abre el laboratorio Replit del curso y selecciona la lección 03.
 2. Crea un bucle `for` con cinco intentos.
 3. Dentro del bucle, compara `guess` con `secretNumber`.
 4. Muestra mensajes diferentes para acierto y error.

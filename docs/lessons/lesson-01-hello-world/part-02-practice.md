@@ -16,7 +16,7 @@
 
 </div>
 
-> **Laboratorio principal:** Replit pendiente.  
+> **Laboratorio principal:** [Abrir Replit y elegir 01](https://replit.com/github.com/ICEQ2026/java-fundamentals-course-iceq).
 > **Archivo base:** `starter-files/lesson-01-hello-world/Main.java`.  
 > **Solución de referencia:** `completed-examples/lesson-01-hello-world/`.
 
@@ -52,9 +52,9 @@ Al finalizar, el estudiante tendrá:
 
 ### abrir Replit
 
-Abre el enlace Replit de la lección 01 cuando esté disponible en el plan de curso.
+Abre el enlace Replit del curso y elige la lección 01 en la consola.
 
-Si todavía no existe el Repl, el equipo puede crearlo así:
+Si el import del repositorio no carga, el equipo puede crear un Repl manual así:
 
 1. Entrar a Replit.
 2. Crear un proyecto Java.
